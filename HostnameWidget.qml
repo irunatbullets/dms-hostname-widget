@@ -4,6 +4,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -14,7 +15,7 @@ PluginComponent {
         Row {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 name: "monitor"
                 size: Theme.iconSizeSmall
                 color: Theme.surfaceText
@@ -34,7 +35,7 @@ PluginComponent {
         Column {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 name: "monitor"
                 size: Theme.iconSizeSmall
                 color: Theme.surfaceText
